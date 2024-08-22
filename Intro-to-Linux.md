@@ -111,5 +111,6 @@ Some other stuff you might find:
   * arm compiler
   * [pandoc](https://pandoc.org/installing.html) (optional)
 
+from an autoconf-generated Makefile uses a prefix of /usr/local—that is, binary programs go in /usr/local/bin, libraries go in /usr/local/lib, and so on. You will often want to change that prefix like this:
 
 Once the prior has been installed, you may continue with [ubuntu](../Embedded%20Systems/UpdloadCode_ARMToolChain.md)
